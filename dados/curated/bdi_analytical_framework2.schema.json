@@ -4,5 +4,5 @@
   "ativo": "str",
   "contratos_em_aberto": "object",
   "valor_referencial_mil_r": "object",
-  "tipo": "object"
+  "tipo": "str"
 }
